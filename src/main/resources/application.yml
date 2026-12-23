@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: clinic-booking
+  datasource:
+    # A file next to the program. Set SPRING_DATASOURCE_URL, _USERNAME and _PASSWORD to use PostgreSQL instead.
+    url: jdbc:h2:file:./data/clinic
+    username: sa
+    password: ""
+  threads:
+    virtual:
+      enabled: true
+  jackson:
+    default-property-inclusion: non_null
+
+server:
+  error:
+    include-message: never
+
+clinic:
+  name: Roysambu Family Clinic
+  zone: Africa/Nairobi
+  # Patients can book from this long before an appointment...
+  notice: 1h
+  # ...up to this many days ahead.
+  days-ahead: 60
+  # Patients can cancel or move until this long before. Staff can at any time.
+  change-until: 2h
+  most-upcoming-per-phone: 3
+  # When to send a reminder, and how often to look for ones that are due.
+  remind-before: 24h
+  reminder-check: 5m
+  staff:
+    username: reception
+    # Set CLINIC_STAFF_PASSWORD. Without it, a new password is made and logged at every start.
+    password: ""
+  demo: false

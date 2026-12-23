@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book an appointment</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<header><h1 id="clinic">Clinic</h1><p>Book an appointment online</p></header>
+<main>
+<section id="choose">
+  <h2>1. Choose a doctor</h2>
+  <div id="doctors" class="cards"></div>
+  <h2>2. Choose a time</h2>
+  <div class="week"><button id="earlier" type="button">Earlier</button><strong id="range"></strong><button id="later" type="button">Later</button></div>
+  <div id="days"><p class="quiet">Choose a doctor to see open times.</p></div>
+  <h2>3. Your details</h2>
+  <form id="book">
+    <p id="chosen" class="quiet">No time chosen yet.</p>
+    <label>Patient's name <input name="patientName" required maxlength="100" autocomplete="name"></label>
+    <label>Mobile number <input name="phone" required maxlength="30" inputmode="tel" placeholder="0712 345 678" autocomplete="tel"></label>
+    <label>Reason for the visit <span class="quiet">(if you'd like to say)</span> <input name="reason" maxlength="500"></label>
+    <button id="submit" disabled>Book</button>
+  </form>
+</section>
+<section id="done" hidden></section>
+<p id="error" role="alert" hidden></p>
+<section id="lookup">
+  <h2>Already booked?</h2>
+  <form id="find"><label>Reference <input name="reference" required maxlength="20" placeholder="ABCDE-FGHJK"></label> <button>Look it up</button></form>
+</section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

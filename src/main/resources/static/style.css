@@ -1,0 +1,26 @@
+:root { --ink: #17302d; --quiet: #5b706d; --line: #d5e0de; --brand: #0b6b5e; --pale: #e8f3f1; --bg: #f7faf9; --bad: #9c2b1f; color-scheme: light; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: var(--ink); background: var(--bg); }
+header { background: var(--brand); color: #fff; padding: 1.5rem max(1rem, calc(50vw - 27rem)); }
+header h1 { margin: 0; font-size: 1.5rem; } header p { margin: 0; opacity: .85; }
+main { max-width: 56rem; margin: 0 auto; padding: .5rem 1rem 3rem; }
+h2 { font-size: 1.1rem; margin: 1.6rem 0 .6rem; }
+.quiet { color: var(--quiet); }
+button { font: inherit; border: 1px solid var(--line); background: #fff; color: var(--ink); border-radius: 8px; padding: .5rem .9rem; cursor: pointer; }
+button:hover { border-color: var(--brand); } button:focus-visible, input:focus-visible { outline: 3px solid #7fc4b9; outline-offset: 1px; }
+button:disabled { opacity: .5; cursor: default; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: .7rem; }
+.cards button { text-align: left; padding: .8rem 1rem; } .cards span { display: block; color: var(--quiet); }
+button[aria-pressed=true] { background: var(--brand); border-color: var(--brand); color: #fff; } button[aria-pressed=true] span { color: #d8efeb; }
+.week { display: flex; align-items: center; justify-content: space-between; margin-bottom: .6rem; }
+.day { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: .7rem .9rem; margin-bottom: .6rem; }
+.day h3 { margin: 0 0 .5rem; font-size: .95rem; } .times { display: flex; flex-wrap: wrap; gap: .4rem; }
+.times button { padding: .3rem .7rem; font-variant-numeric: tabular-nums; }
+form { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 1rem; display: grid; gap: .8rem; }
+form p { margin: 0; } label { display: grid; gap: .25rem; }
+input { font: inherit; padding: .5rem .7rem; border: 1px solid var(--line); border-radius: 8px; width: 100%; }
+#submit, #find button { background: var(--brand); color: #fff; border-color: var(--brand); justify-self: start; }
+#done { background: var(--pale); border-radius: 12px; padding: 1.2rem; margin-top: 1.5rem; } #done h2 { margin-top: 0; }
+.reference { font: 600 1.5rem ui-monospace, monospace; letter-spacing: .05em; }
+#error { background: #fbeae7; color: var(--bad); border-radius: 8px; padding: .7rem 1rem; }
